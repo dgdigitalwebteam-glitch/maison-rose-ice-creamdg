@@ -1,0 +1,6 @@
+{
+  "name": "Maison Rosé – Luxury Artisanal Ice Cream & Patisserie",
+  "description": "Discover handcrafted gelato, velvet soft serve, milkshakes, sundaes, Belgian waffles, and sculptural ice cream cakes with online ordering, WhatsApp checkout, store locator, and live admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
